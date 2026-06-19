@@ -1,0 +1,5 @@
+name = "sparseMerkleSpec"
+defaultTargets = ["SparseMerkleSpec"]
+
+[[lean_lib]]
+name = "SparseMerkleSpec"

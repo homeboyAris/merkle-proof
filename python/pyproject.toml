@@ -1,0 +1,23 @@
+[project]
+name = "sparse-merkle"
+version = "0.1.0"
+description = "Sparse Merkle tree (256-bit) with inclusion / non-inclusion proofs and batch multiproofs, under SHA-256 and Keccak-256 (EVM) hash domains. Byte-identical proofs across Rust, TypeScript, Python, and an on-chain Move verifier."
+requires-python = ">=3.10"
+license = "MIT OR Apache-2.0"
+keywords = ["merkle", "sparse-merkle-tree", "proof", "cryptography", "blockchain"]
+
+[project.urls]
+Repository = "https://github.com/homeboyAris/merkle-proof"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.optional-dependencies]
+dev = ["pytest", "hypothesis", "pytest-benchmark"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "vectors": [
+    {
+      "description": "proof against empty tree for zero key",
+      "hasher": "sha256",
+      "tree_state": [],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "value": null,
+        "siblings": [],
+        "bitmap": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x9b97517f25140762b9e187bae23a31ab78a4230354dece720bbbefcfce8de5a0",
+      "expected": true
+    },
+    {
+      "description": "single leaf tree, prove the only key",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x6f6e6c79"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+        "value": "0x6f6e6c79",
+        "siblings": [],
+        "bitmap": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xb6e26227928457ef756cacf36b175914c7e8376aaaa19055a87ad8ea5faf8e1e",
+      "expected": true
+    },
+    {
+      "description": "value updated, proof reflects new value",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x7632"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+        "value": "0x7632",
+        "siblings": [],
+        "bitmap": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xc22860c89b95a5c914a2f728da20a0e06daa70699f3cda225ac14964685fbb3e",
+      "expected": true
+    },
+    {
+      "description": "two keys sharing 254-bit prefix, prove first",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x8000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x6669727374"
+        },
+        {
+          "key": "0x8000000000000000000000000000000000000000000000000000000000000001",
+          "value": "0x7365636f6e64"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x8000000000000000000000000000000000000000000000000000000000000000",
+        "value": "0x6669727374",
+        "siblings": [
+          "0x3cf5cf793f276b1d632acfe25011ee2244284f48774bb654be308ac3d37fc875"
+        ],
+        "bitmap": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe"
+      },
+      "root": "0x8545e399fce229a64bd5ecc5df233cf2224c3033eb66b5389de02fd78a8b04f8",
+      "expected": true
+    },
+    {
+      "description": "two keys sharing 254-bit prefix, prove second",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x8000000000000000000000000000000000000000000000000000000000000000",
+          "value": "0x6669727374"
+        },
+        {
+          "key": "0x8000000000000000000000000000000000000000000000000000000000000001",
+          "value": "0x7365636f6e64"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x8000000000000000000000000000000000000000000000000000000000000001",
+        "value": "0x7365636f6e64",
+        "siblings": [
+          "0xce45de851dcbc9be7a3ab3101d66dadfece7d2cfefb6ff7e9bd799f7fcd124f6"
+        ],
+        "bitmap": "0xfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffe"
+      },
+      "root": "0x8545e399fce229a64bd5ecc5df233cf2224c3033eb66b5389de02fd78a8b04f8",
+      "expected": true
+    }
+  ]
+}

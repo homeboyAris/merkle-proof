@@ -1,0 +1,32 @@
+[package]
+name = "sparse-merkle"
+version = "0.1.0"
+edition = "2021"
+description = "Sparse Merkle tree (256-bit) with inclusion / non-inclusion proofs and batch multiproofs, under SHA-256 and Keccak-256 (EVM) hash domains. Reference implementation; byte-identical proofs across Rust, TypeScript, Python, and an on-chain Move verifier, with a Lean 4 formal spec."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/homeboyAris/merkle-proof"
+readme = "../README.md"
+keywords = ["merkle", "sparse-merkle-tree", "proof", "cryptography", "blockchain"]
+categories = ["cryptography", "data-structures"]
+
+[dependencies]
+sha2 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+proptest = "1"
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[features]
+default = ["sha256"]
+sha256 = []
+keccak = ["sha3"]
+
+[dependencies.sha3]
+version = "0.10"
+optional = true
+
+[[bench]]
+name = "tree"
+harness = false

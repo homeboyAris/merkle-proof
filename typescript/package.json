@@ -1,0 +1,31 @@
+{
+  "name": "sparse-merkle",
+  "version": "0.1.0",
+  "description": "Sparse Merkle tree (256-bit) with inclusion / non-inclusion proofs and batch multiproofs, under SHA-256 and Keccak-256 (EVM) hash domains. Byte-identical proofs across Rust, TypeScript, Python, and an on-chain Move verifier.",
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/homeboyAris/merkle-proof.git",
+    "directory": "typescript"
+  },
+  "keywords": [
+    "merkle",
+    "sparse-merkle-tree",
+    "proof",
+    "cryptography",
+    "blockchain"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "bench": "vitest bench"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.7.0"
+  },
+  "devDependencies": {
+    "fast-check": "^3.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

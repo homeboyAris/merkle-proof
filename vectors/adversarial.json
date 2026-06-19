@@ -1,0 +1,1204 @@
+{
+  "version": 1,
+  "vectors": [
+    {
+      "description": "tampered value",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0xffffffffffffffff",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "valid proof, wrong root",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "expected": false
+    },
+    {
+      "description": "flipped bitmap bit",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x97ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "extra sibling appended",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf",
+          "0xdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "missing last sibling",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "swapped first and last siblings",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "truncated key (not 32 bytes)",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0xaabb",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "claim non-inclusion for included key",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": null,
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "all siblings zeroed",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x0000000000000000000000000000000000000000000000000000000000000000"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "proof from different tree applied to wrong root",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0xf8d2a9cd816f8d88f1426efc1b7ebe118fcd2e3883c8063ddc255e875b7ed1eb",
+          "0xa7fba232946ae65cc61a54d2d642a88f82fa98b3d5b51298449c1751c742b57a"
+        ],
+        "bitmap": "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 0",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xbb324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 1",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf825e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 2",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c8048900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 3",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f8320d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 4",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b8b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 5",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46e89c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 6",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26afab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 7",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d0270b6b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 8",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9994fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    },
+    {
+      "description": "single bit flip in sibling 9",
+      "hasher": "sha256",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        }
+      ],
+      "operation": "verify_invalid",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2d1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0x1c804c900c26efab5d79f16aa3023ded64ec9d4b383c5118013818c15668bc2c",
+          "0x8938f83a0d027036b7bfb287ddd3691d228e3c9da24e64a7b6e8c41c3dcb6bcf"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xe6f775ebc39ab92ee0a91e3a0cdb9be4fa2a6a59ead246413ae9640e5f600c6e",
+      "expected": false
+    }
+  ]
+}

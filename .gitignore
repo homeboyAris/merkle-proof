@@ -1,0 +1,15 @@
+rust/target/
+typescript/node_modules/
+typescript/dist/
+python/.venv/
+python/__pycache__/
+python/.pytest_cache/
+python/.hypothesis/
+python/src/*.egg-info/
+move/build/
+move/.aptos/
+spec/.lake/
+*.pyc
+__pycache__/
+rust/mutants.out/
+move/boogie.bpl

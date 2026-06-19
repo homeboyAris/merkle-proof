@@ -1,0 +1,3 @@
+import SparseMerkleSpec.Defs
+import SparseMerkleSpec.Properties
+import SparseMerkleSpec.Canonical

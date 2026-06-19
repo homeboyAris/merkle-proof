@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sparse Merkle Proof Explorer</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #c9d1d9;
+    --muted: #8b949e;
+    --green: #3fb950;
+    --red: #f85149;
+    --blue: #58a6ff;
+    --yellow: #d29922;
+    --font: 'SF Mono', 'Cascadia Code', 'Fira Code', 'JetBrains Mono', monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 13px;
+    line-height: 1.5;
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  h1 { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+  .subtitle { color: var(--muted); font-size: 12px; margin-bottom: 24px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 16px;
+  }
+  .panel h2 { font-size: 13px; font-weight: 600; margin-bottom: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+  textarea {
+    width: 100%;
+    height: 200px;
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 8px;
+    font-family: var(--font);
+    font-size: 12px;
+    resize: vertical;
+  }
+  textarea:focus { outline: none; border-color: var(--blue); }
+  button {
+    background: var(--blue);
+    color: #000;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-family: var(--font);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 8px;
+    margin-right: 8px;
+  }
+  button:hover { opacity: 0.9; }
+  button.secondary { background: var(--border); color: var(--text); }
+  .result {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: 600;
+    display: none;
+  }
+  .result.valid { display: block; background: #0d1f0d; border: 1px solid var(--green); color: var(--green); }
+  .result.invalid { display: block; background: #1f0d0d; border: 1px solid var(--red); color: var(--red); }
+  #tree-svg { width: 100%; min-height: 400px; }
+  .node-circle { transition: fill 0.3s, stroke 0.3s; }
+  .hash-label { font-size: 9px; fill: var(--muted); }
+  .hash-label.active { fill: var(--text); }
+  .edge-line { stroke: var(--border); stroke-width: 1.5; transition: stroke 0.3s; }
+  .info-row { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px solid var(--border); }
+  .info-key { color: var(--muted); }
+  .info-val { color: var(--text); font-size: 11px; word-break: break-all; }
+  .step-list { margin-top: 12px; max-height: 200px; overflow-y: auto; }
+  .step {
+    padding: 4px 8px;
+    border-left: 2px solid var(--border);
+    margin-bottom: 4px;
+    font-size: 11px;
+    opacity: 0.4;
+    transition: opacity 0.3s;
+  }
+  .step.active { opacity: 1; border-left-color: var(--blue); }
+  .step.pass { border-left-color: var(--green); }
+  .step.fail { border-left-color: var(--red); }
+  @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>Sparse Merkle Proof Explorer</h1>
+<p class="subtitle">Paste proof JSON + root hash. Watch verification step by step.</p>
+
+<div class="grid">
+  <div class="panel">
+    <h2>Input</h2>
+    <label style="color:var(--muted);font-size:11px">Proof JSON</label>
+    <textarea id="proof-input" spellcheck="false">{
+  "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+  "value": "0x0000000000000000",
+  "siblings": [],
+  "bitmap": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+}</textarea>
+    <label style="color:var(--muted);font-size:11px;margin-top:8px;display:block">Root Hash</label>
+    <input id="root-input" type="text" value="0x5f2e8d77df82486512f7caa5265db2f4a325816ae37c1f830a5e8182f70fb892" style="width:100%;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:4px;padding:6px 8px;font-family:var(--font);font-size:12px;margin-top:4px">
+    <div style="margin-top:12px">
+      <button onclick="runVerify()">Verify</button>
+      <button class="secondary" onclick="loadSample('inclusion')">Sample: Inclusion</button>
+      <button class="secondary" onclick="loadSample('non_inclusion')">Sample: Non-inclusion</button>
+      <button class="secondary" onclick="loadSample('adversarial')">Sample: Tampered</button>
+    </div>
+    <div id="result" class="result"></div>
+  </div>
+
+  <div class="panel">
+    <h2>Verification Path</h2>
+    <svg id="tree-svg" viewBox="0 0 560 420"></svg>
+    <div id="info" style="margin-top:12px"></div>
+  </div>
+</div>
+
+<div class="panel" style="margin-top:24px">
+  <h2>Step-by-step</h2>
+  <div id="steps" class="step-list"></div>
+</div>
+
+<script>
+const SAMPLES = {
+  inclusion: {
+    proof: {
+      key: "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      value: "0x0000000000000000",
+      siblings: [],
+      bitmap: "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    root: "0x5f2e8d77df82486512f7caa5265db2f4a325816ae37c1f830a5e8182f70fb892"
+  },
+  non_inclusion: {
+    proof: {
+      key: "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      value: null,
+      siblings: [],
+      bitmap: "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    root: "0xd99de8f49d64e30cdd8bfce6bd5f6cf943a4df75e2f643c44c9bdeb647804d03"
+  },
+  adversarial: {
+    proof: {
+      key: "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      value: "0xffffffffffffffff",
+      siblings: [],
+      bitmap: "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+    },
+    root: "0x5f2e8d77df82486512f7caa5265db2f4a325816ae37c1f830a5e8182f70fb892"
+  }
+};
+
+function loadSample(name) {
+  const s = SAMPLES[name];
+  document.getElementById('proof-input').value = JSON.stringify(s.proof, null, 2);
+  document.getElementById('root-input').value = s.root;
+}
+
+function hexToBytes(hex) {
+  const h = hex.startsWith('0x') ? hex.slice(2) : hex;
+  const bytes = new Uint8Array(h.length / 2);
+  for (let i = 0; i < bytes.length; i++) bytes[i] = parseInt(h.slice(i*2, i*2+2), 16);
+  return bytes;
+}
+
+function bytesToHex(bytes) {
+  return '0x' + Array.from(bytes).map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+function shortHex(hex) {
+  const h = hex.startsWith('0x') ? hex.slice(2) : hex;
+  return h.slice(0, 8) + '...' + h.slice(-4);
+}
+
+async function sha256(data) {
+  const hash = await crypto.subtle.digest('SHA-256', data);
+  return new Uint8Array(hash);
+}
+
+async function hashLeaf(key, value) {
+  const buf = new Uint8Array(1 + key.length + value.length);
+  buf[0] = 0x00;
+  buf.set(key, 1);
+  buf.set(value, 1 + key.length);
+  return await sha256(buf);
+}
+
+async function hashNode(left, right) {
+  const buf = new Uint8Array(65);
+  buf[0] = 0x01;
+  buf.set(left, 1);
+  buf.set(right, 33);
+  return await sha256(buf);
+}
+
+async function computeDefaults() {
+  const d = new Array(257);
+  d[256] = await hashLeaf(new Uint8Array(32), new Uint8Array(32));
+  for (let i = 255; i >= 0; i--) d[i] = await hashNode(d[i+1], d[i+1]);
+  return d;
+}
+
+function getBit(key, depth) {
+  const byteIdx = Math.floor(depth / 8);
+  const bitIdx = 7 - (depth % 8);
+  return byteIdx < key.length ? ((key[byteIdx] >> bitIdx) & 1) === 1 : false;
+}
+
+function bitmapGet(bm, idx) {
+  const byteIdx = Math.floor(idx / 8);
+  const bitIdx = 7 - (idx % 8);
+  return byteIdx < bm.length ? ((bm[byteIdx] >> bitIdx) & 1) === 1 : false;
+}
+
+function ctEq(a, b) {
+  if (a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a[i] ^ b[i];
+  return d === 0;
+}
+
+async function runVerify() {
+  const resultEl = document.getElementById('result');
+  const stepsEl = document.getElementById('steps');
+  const svg = document.getElementById('tree-svg');
+  resultEl.className = 'result';
+  stepsEl.innerHTML = '';
+  svg.innerHTML = '';
+
+  let proof, rootHex;
+  try {
+    proof = JSON.parse(document.getElementById('proof-input').value);
+    rootHex = document.getElementById('root-input').value.trim();
+  } catch(e) {
+    resultEl.className = 'result invalid';
+    resultEl.textContent = 'Invalid JSON: ' + e.message;
+    return;
+  }
+
+  const keyBytes = hexToBytes(proof.key);
+  const rootBytes = hexToBytes(rootHex);
+  const bitmapBytes = hexToBytes(proof.bitmap);
+  const defaults = await computeDefaults();
+
+  const SHOW_DEPTH = 10;
+  const steps = [];
+
+  let current;
+  if (proof.value !== null) {
+    const valBytes = hexToBytes(proof.value);
+    current = await hashLeaf(keyBytes, valBytes);
+    steps.push({ depth: 256, hash: bytesToHex(current), label: 'Leaf hash: H(0x00 || key || value)', type: 'leaf' });
+  } else {
+    current = defaults[256];
+    steps.push({ depth: 256, hash: bytesToHex(current), label: 'Empty leaf (non-inclusion)', type: 'empty' });
+  }
+
+  let sibIdx = 0;
+  let failed = false;
+  let failDepth = -1;
+
+  for (let depth = 255; depth >= 0; depth--) {
+    let sibling;
+    let isDefault;
+    if (bitmapGet(bitmapBytes, depth)) {
+      sibling = defaults[depth + 1];
+      isDefault = true;
+    } else {
+      if (sibIdx >= proof.siblings.length) { failed = true; failDepth = depth; break; }
+      sibling = hexToBytes(proof.siblings[sibIdx]);
+      sibIdx++;
+      isDefault = false;
+      if (sibling.length !== 32) { failed = true; failDepth = depth; break; }
+    }
+
+    const bit = getBit(keyBytes, depth);
+    const [left, right] = bit ? [sibling, current] : [current, sibling];
+    current = await hashNode(left, right);
+
+    if (depth >= 256 - SHOW_DEPTH || depth < SHOW_DEPTH || depth % 32 === 0) {
+      steps.push({
+        depth,
+        hash: bytesToHex(current),
+        label: `Depth ${depth}: H(${bit ? 'sib' : 'cur'}, ${bit ? 'cur' : 'sib'})${isDefault ? ' [default sib]' : ''}`,
+        type: 'node',
+        direction: bit ? 'right' : 'left'
+      });
+    }
+  }
+
+  if (!failed && sibIdx !== proof.siblings.length) {
+    failed = true;
+  }
+
+  const valid = !failed && ctEq(current, rootBytes);
+
+  steps.push({
+    depth: -1,
+    hash: bytesToHex(current),
+    label: valid
+      ? `Root matches: ${shortHex(bytesToHex(current))}`
+      : `Root mismatch: got ${shortHex(bytesToHex(current))}, expected ${shortHex(rootHex)}`,
+    type: valid ? 'pass' : 'fail'
+  });
+
+  resultEl.className = 'result ' + (valid ? 'valid' : 'invalid');
+  resultEl.textContent = valid
+    ? (proof.value !== null ? 'VALID inclusion proof' : 'VALID non-inclusion proof')
+    : 'INVALID proof' + (failDepth >= 0 ? ` (failed at depth ${failDepth})` : '');
+
+  drawTree(svg, steps, valid);
+  animateSteps(stepsEl, steps);
+}
+
+function drawTree(svg, steps, valid) {
+  const W = 560, H = 420;
+  const nodeSteps = steps.filter(s => s.depth >= 0);
+  const n = nodeSteps.length;
+  const yStep = Math.min(36, (H - 60) / n);
+
+  let html = '';
+  for (let i = 0; i < n; i++) {
+    const s = nodeSteps[i];
+    const x = W / 2;
+    const y = 30 + i * yStep;
+    const color = s.type === 'leaf' || s.type === 'empty'
+      ? 'var(--yellow)'
+      : s.type === 'pass' ? 'var(--green)' : s.type === 'fail' ? 'var(--red)' : 'var(--blue)';
+
+    if (i > 0) {
+      const py = 30 + (i - 1) * yStep;
+      const prevS = nodeSteps[i - 1];
+      const dx = prevS.direction === 'right' ? 15 : prevS.direction === 'left' ? -15 : 0;
+      html += `<line x1="${x + dx}" y1="${py + 8}" x2="${x}" y2="${y - 8}" class="edge-line" style="stroke:${color}"/>`;
+    }
+
+    html += `<circle cx="${x}" cy="${y}" r="6" class="node-circle" fill="${color}" stroke="${color}" opacity="0" style="animation:fadeIn 0.3s ${i * 80}ms forwards"/>`;
+    html += `<text x="${x + 14}" y="${y + 4}" class="hash-label" opacity="0" style="animation:fadeIn 0.3s ${i * 80 + 40}ms forwards">${shortHex(s.hash)}</text>`;
+
+    if (s.type === 'leaf' || s.type === 'empty') {
+      html += `<text x="${x - 14}" y="${y + 4}" text-anchor="end" class="hash-label" opacity="0" style="animation:fadeIn 0.3s ${i * 80}ms forwards">${s.type === 'leaf' ? 'LEAF' : 'EMPTY'}</text>`;
+    }
+  }
+
+  html += `<style>@keyframes fadeIn { to { opacity: 1; } }</style>`;
+  svg.innerHTML = html;
+  svg.setAttribute('viewBox', `0 0 ${W} ${Math.max(H, 30 + n * yStep + 20)}`);
+}
+
+function animateSteps(container, steps) {
+  steps.forEach((s, i) => {
+    const div = document.createElement('div');
+    div.className = 'step';
+    div.textContent = s.label;
+    container.appendChild(div);
+    setTimeout(() => {
+      div.classList.add('active');
+      if (s.type === 'pass') div.classList.add('pass');
+      if (s.type === 'fail') div.classList.add('fail');
+      div.scrollIntoView({ block: 'nearest' });
+    }, i * 60);
+  });
+}
+</script>
+</body>
+</html>

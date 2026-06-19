@@ -1,0 +1,17 @@
+[package]
+name = "sparse_merkle"
+version = "1.0.0"
+authors = ["homeboyAris"]
+license = "MIT OR Apache-2.0"
+
+[addresses]
+sparse_merkle = "_"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]

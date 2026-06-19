@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "source": "rust",
+  "entries": [
+    {
+      "source": "rust",
+      "description": "inclusion first key, 1-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [],
+        "bitmap": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x6f4e619101a32b66c15582e97d5c55c26e8ca97b35e9d315a6c8c6ba67dfdaad",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "non-inclusion absent key, 1-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        }
+      ],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0x3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea",
+        "value": null,
+        "siblings": [
+          "0x019a483e938104a58680aa5946350cebcf61db33db691f1bba86a6fec2e47da5"
+        ],
+        "bitmap": "0xbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x6f4e619101a32b66c15582e97d5c55c26e8ca97b35e9d315a6c8c6ba67dfdaad",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion first key, 2-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4"
+        ],
+        "bitmap": "0xdfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x7cd83a828aa3317b9f4423255f508da4a200fe64bcea203bf4986268acb861bf",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion last key, 2-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+        "value": "0x0101010101010101",
+        "siblings": [
+          "0x3bb2e62f2f521f3d9cee8f5576510ab381785bccf41a964024263510ba00f3d6"
+        ],
+        "bitmap": "0xdfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x7cd83a828aa3317b9f4423255f508da4a200fe64bcea203bf4986268acb861bf",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "non-inclusion absent key, 2-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        }
+      ],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0x252f10c83610ebca1a059c0bae8255eba2f95be4d1d7bcfa89d7248a82d9f111",
+        "value": null,
+        "siblings": [
+          "0x808bbe72689050f87ce50d210642f27c32ec792283b88c89cbca1fccb97e6911"
+        ],
+        "bitmap": "0xbfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x7cd83a828aa3317b9f4423255f508da4a200fe64bcea203bf4986268acb861bf",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion first key, 4-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0xf8d2a9cd816f8d88f1426efc1b7ebe118fcd2e3883c8063ddc255e875b7ed1eb",
+          "0x9f8a91655b7b06e3806dcf970449d855532dbcd92831026fd4bf612d343da7f7"
+        ],
+        "bitmap": "0x1fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x1452494fcffed0fe23fb7c810435bdb75b1347c550fecedb99aae802dec74531",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion last key, 4-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+        "value": "0x0303030303030303",
+        "siblings": [
+          "0x808bbe72689050f87ce50d210642f27c32ec792283b88c89cbca1fccb97e6911",
+          "0x9f8a91655b7b06e3806dcf970449d855532dbcd92831026fd4bf612d343da7f7"
+        ],
+        "bitmap": "0x3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x1452494fcffed0fe23fb7c810435bdb75b1347c550fecedb99aae802dec74531",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "non-inclusion absent key, 4-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        }
+      ],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0xaaa9402664f1a41f40ebbc52c9993eb66aeb366602958fdfaa283b71e64db123",
+        "value": null,
+        "siblings": [
+          "0x5bb4b4f85a0a16b0ad5c66acccfddcf344a6dc8a6b59bfd4b913bf8ca8c07161",
+          "0xed2cb2014fd3c570d99789d1660ed4c7cc909adca2bbc9166d9727abf1e271da"
+        ],
+        "bitmap": "0x3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x1452494fcffed0fe23fb7c810435bdb75b1347c550fecedb99aae802dec74531",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion first key, 8-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0xf827e9c46ea9c54d7c2f1b41550e72f0e4fb0361d73ab05ba0e827538cca46f4",
+          "0xf8d2a9cd816f8d88f1426efc1b7ebe118fcd2e3883c8063ddc255e875b7ed1eb",
+          "0x156f39e943724f02127c9ee6b9fe8e9bfeec4b5e9a7aef224de9e258cdd2d6ea"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xa980c5da5c6af3d874973b87adab3e9591b6c5be51d79d8d0cad395cd4ad9463",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion last key, 8-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+        "value": "0x0707070707070707",
+        "siblings": [
+          "0xe9af289b9af27b80c5bde4f8d03582ad80ae0668c881ebc8b01240cd0163a636",
+          "0xda11959d536727e4de2913245b4181ee0cee0cfc62f54d7e85b1d222ca1695c0",
+          "0xc4170b724d47490778ebd4c9b799d1247a8ccd6f0b501f9cc2f509a022f24d9e"
+        ],
+        "bitmap": "0x4fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xa980c5da5c6af3d874973b87adab3e9591b6c5be51d79d8d0cad395cd4ad9463",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "non-inclusion absent key, 8-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        }
+      ],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0xacac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0",
+        "value": null,
+        "siblings": [
+          "0xbc7097ac68f5e8ad56b2559b8e91a76a681621f9d8e5ca6af33ba3e87830ac25",
+          "0xc4170b724d47490778ebd4c9b799d1247a8ccd6f0b501f9cc2f509a022f24d9e"
+        ],
+        "bitmap": "0x3fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0xa980c5da5c6af3d874973b87adab3e9591b6c5be51d79d8d0cad395cd4ad9463",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion first key, 16-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        },
+        {
+          "key": "0x01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "value": "0x0a0a0a0a0a0a0a0a"
+        },
+        {
+          "key": "0xe7cf46a078fed4fafd0b5e3aff144802b853f8ae459a4f0c14add3314b7cc3a6",
+          "value": "0x0b0b0b0b0b0b0b0b"
+        },
+        {
+          "key": "0xef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+          "value": "0x0c0c0c0c0c0c0c0c"
+        },
+        {
+          "key": "0x9d1e0e2d9459d06523ad13e28a4093c2316baafe7aec5b25f30eba2e113599c4",
+          "value": "0x0d0d0d0d0d0d0d0d"
+        },
+        {
+          "key": "0x4d7b3ef7300acf70c892d8327db8272f54434adbc61a4e130a563cb59a0d0f47",
+          "value": "0x0e0e0e0e0e0e0e0e"
+        },
+        {
+          "key": "0xdc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+          "value": "0x0f0f0f0f0f0f0f0f"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+        "value": "0x0000000000000000",
+        "siblings": [
+          "0xba324c9b9b9b8e9995fc07a711e3da26901d507723b6c050e017bb9855b52570",
+          "0x7df2311e28a4b46d7dc3f4ba4e1bfb42c172fd135c58300022e92c1efa736e25",
+          "0xf16075889f7479ae345d52aac41b17fc6704b85399b1723df0e868f2285e994b",
+          "0x0212667562d96c2946b64230980021970d96e655e68c06659c5cd2c9f64bd823"
+        ],
+        "bitmap": "0x17ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x20c72439a083751e92a769dc84336cdbe3998e18c30ba596b1d2008e3ed6806d",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "inclusion last key, 16-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        },
+        {
+          "key": "0x01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "value": "0x0a0a0a0a0a0a0a0a"
+        },
+        {
+          "key": "0xe7cf46a078fed4fafd0b5e3aff144802b853f8ae459a4f0c14add3314b7cc3a6",
+          "value": "0x0b0b0b0b0b0b0b0b"
+        },
+        {
+          "key": "0xef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+          "value": "0x0c0c0c0c0c0c0c0c"
+        },
+        {
+          "key": "0x9d1e0e2d9459d06523ad13e28a4093c2316baafe7aec5b25f30eba2e113599c4",
+          "value": "0x0d0d0d0d0d0d0d0d"
+        },
+        {
+          "key": "0x4d7b3ef7300acf70c892d8327db8272f54434adbc61a4e130a563cb59a0d0f47",
+          "value": "0x0e0e0e0e0e0e0e0e"
+        },
+        {
+          "key": "0xdc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+          "value": "0x0f0f0f0f0f0f0f0f"
+        }
+      ],
+      "operation": "prove_inclusion",
+      "proof": {
+        "key": "0xdc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+        "value": "0x0f0f0f0f0f0f0f0f",
+        "siblings": [
+          "0x3dee518b24500014080c7beff75142a222db2fe21a11acccea4cc1ed4d94dbc4",
+          "0x47e5f12064dee8f91feae3a025726dc1bf4e1710efee7a70a118922f00e634d4",
+          "0xaabaa50fd81a400ced54d31393ded06e8bfa8a881ed7bf9775a2e02280ff95c0",
+          "0x32288822efb223843c647e8851d7b5c417fa1d390379ecf33a897a32fed30ed1",
+          "0xc922d107dd23740c21c5c37167d639ffed8a4782e0e98d974c1050cd0c9a8e7c"
+        ],
+        "bitmap": "0x0bffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x20c72439a083751e92a769dc84336cdbe3998e18c30ba596b1d2008e3ed6806d",
+      "expected": true
+    },
+    {
+      "source": "rust",
+      "description": "non-inclusion absent key, 16-leaf tree",
+      "tree_state": [
+        {
+          "key": "0x6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+          "value": "0x0000000000000000"
+        },
+        {
+          "key": "0x4bf5122f344554c53bde2ebb8cd2b7e3d1600ad631c385a5d7cce23c7785459a",
+          "value": "0x0101010101010101"
+        },
+        {
+          "key": "0xdbc1b4c900ffe48d575b5da5c638040125f65db0fe3e24494b76ea986457d986",
+          "value": "0x0202020202020202"
+        },
+        {
+          "key": "0x084fed08b978af4d7d196a7446a86b58009e636b611db16211b65a9aadff29c5",
+          "value": "0x0303030303030303"
+        },
+        {
+          "key": "0xe52d9c508c502347344d8c07ad91cbd6068afc75ff6292f062a09ca381c89e71",
+          "value": "0x0404040404040404"
+        },
+        {
+          "key": "0xe77b9a9ae9e30b0dbdb6f510a264ef9de781501d7b6b92ae89eb059c5ab743db",
+          "value": "0x0505050505050505"
+        },
+        {
+          "key": "0x67586e98fad27da0b9968bc039a1ef34c939b9b8e523a8bef89d478608c5ecf6",
+          "value": "0x0606060606060606"
+        },
+        {
+          "key": "0xca358758f6d27e6cf45272937977a748fd88391db679ceda7dc7bf1f005ee879",
+          "value": "0x0707070707070707"
+        },
+        {
+          "key": "0xbeead77994cf573341ec17b58bbf7eb34d2711c993c1d976b128b3188dc1829a",
+          "value": "0x0808080808080808"
+        },
+        {
+          "key": "0x2b4c342f5433ebe591a1da77e013d1b72475562d48578dca8b84bac6651c3cb9",
+          "value": "0x0909090909090909"
+        },
+        {
+          "key": "0x01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "value": "0x0a0a0a0a0a0a0a0a"
+        },
+        {
+          "key": "0xe7cf46a078fed4fafd0b5e3aff144802b853f8ae459a4f0c14add3314b7cc3a6",
+          "value": "0x0b0b0b0b0b0b0b0b"
+        },
+        {
+          "key": "0xef6cbd2161eaea7943ce8693b9824d23d1793ffb1c0fca05b600d3899b44c977",
+          "value": "0x0c0c0c0c0c0c0c0c"
+        },
+        {
+          "key": "0x9d1e0e2d9459d06523ad13e28a4093c2316baafe7aec5b25f30eba2e113599c4",
+          "value": "0x0d0d0d0d0d0d0d0d"
+        },
+        {
+          "key": "0x4d7b3ef7300acf70c892d8327db8272f54434adbc61a4e130a563cb59a0d0f47",
+          "value": "0x0e0e0e0e0e0e0e0e"
+        },
+        {
+          "key": "0xdc0e9c3658a1a3ed1ec94274d8b19925c93e1abb7ddba294923ad9bde30f8cb8",
+          "value": "0x0f0f0f0f0f0f0f0f"
+        }
+      ],
+      "operation": "prove_non_inclusion",
+      "proof": {
+        "key": "0xe3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8",
+        "value": null,
+        "siblings": [
+          "0xab67d1df2472fddfb3b59a6a900e4aeb3ad99107f2ed42f76dbb8086d5683ce4",
+          "0xcdfdad2a374a8d5ed7229f745ad749fd531467fbe027186c0f01ca91462d2e2f",
+          "0x272ed4bf469c7163b965d9caa6ab870f5994dd2750d84d5ee41e1329246c95fb",
+          "0x32288822efb223843c647e8851d7b5c417fa1d390379ecf33a897a32fed30ed1",
+          "0xc922d107dd23740c21c5c37167d639ffed8a4782e0e98d974c1050cd0c9a8e7c"
+        ],
+        "bitmap": "0x13ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "root": "0x20c72439a083751e92a769dc84336cdbe3998e18c30ba596b1d2008e3ed6806d",
+      "expected": true
+    }
+  ]
+}
